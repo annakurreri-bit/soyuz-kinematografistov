@@ -1,0 +1,53 @@
+[
+  {
+    "title": "Расширяя горизонты",
+    "year": 2024,
+    "director": "Ян Латыпов",
+    "categories": [
+      "local_documentary",
+      "participation_documentary"
+    ],
+    "participants": "Ян Латыпов — режиссёр и сценарист; калининградский продюсерский центр «А-НОВА» — производство.",
+    "locations": "Славский район, посёлок Заповедное, Полесский округ, посёлок Железнодорожный.",
+    "description": "Документальное путешествие по Калининградской области вместе с Павлом Погребняковым.",
+    "source_url": "https://cinema39.ru/2025/02/04/poiski-tepla-v-dikih-usloviyah-kld-ribeit/"
+  },
+  {
+    "title": "Отец",
+    "year": 2017,
+    "director": "Станислав Сапачёв",
+    "categories": [
+      "local_fiction",
+      "participation_fiction"
+    ],
+    "participants": "Станислав Сапачёв — калининградский режиссёр.",
+    "locations": "Калининград. Конкретные локации в источнике не перечислены.",
+    "description": "Учебный игровой фильм. Год и место съёмок указаны в публикации Фестивальной дирекции.",
+    "source_url": "https://festdir.ru/2026/09/07/kaliningradskij-rezhissyor-predstavil-svoyu-kartinu-na-mezhdunarodnom-kinofestivale-v-kazani/"
+  },
+  {
+    "title": "Пласт — учебная короткометражная версия",
+    "year": 2017,
+    "director": "Станислав Сапачёв",
+    "categories": [
+      "local_fiction",
+      "participation_fiction"
+    ],
+    "participants": "Станислав Сапачёв — калининградский режиссёр.",
+    "locations": "Калининград. Конкретные локации в источнике не перечислены.",
+    "description": "40-минутный учебный фильм о янтаре и нелегальной добыче. Отдельная запись о короткометражной версии 2017 года.",
+    "source_url": "https://festdir.ru/2026/09/07/kaliningradskij-rezhissyor-predstavil-svoyu-kartinu-na-mezhdunarodnom-kinofestivale-v-kazani/"
+  },
+  {
+    "title": "Встань и иди",
+    "year": 2026,
+    "director": "Карен Захаров",
+    "categories": [
+      "participation_fiction"
+    ],
+    "participants": "Пять практикантов киноотдела Фестивальной дирекции: режиссёрский, административный и костюмерный цеха. Имена в источнике не указаны.",
+    "locations": "Калининградская область: центр «Обсервер», цирк «Виват».",
+    "description": "Игровой полнометражный фильм. 2026 — год съёмок регионального блока; премьера запланирована на 2027 год.",
+    "source_url": "https://cinema39.ru/2026/02/06/v-kaliningradskoj-oblasti-zavershayuts-syomki-polnometrazhnogo-filma-vstan-i-idi/"
+  }
+]
